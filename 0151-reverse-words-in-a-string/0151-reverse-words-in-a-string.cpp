@@ -1,20 +1,18 @@
 class Solution {
 public:
     string reverseWords(string s) {
-         stringstream s2(s);
-         vector<string> ans;
-         string result;
-         string word;
-         while(s2>>word){
-            ans.push_back(word);
-         }
-         reverse(ans.begin(),ans.end());
-         for(int i=0;i<ans.size()-1;i++){
-            result+=ans[i];
-            result+=" ";
-         }
-         result+=ans[ans.size()-1];
-         return result;
-
+        stringstream t(s);
+        vector<string>temp;
+        string word;
+        while(t>>word){
+            temp.push_back(word);
+        }
+        reverse(temp.begin(),temp.end());
+        string res="";
+        for(int i=0;i<temp.size();i++){
+            res+=temp[i];
+            res+=(i==temp.size()-1)?"":" ";
+        }
+        return res;
     }
 };
