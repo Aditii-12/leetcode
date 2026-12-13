@@ -3,11 +3,9 @@ public:
     int maxProfit(vector<int>& prices) {
         int n=prices.size();
         int ans=0;
-        for(int i=0;i<n;i++){
-            int temp=prices[i];
-            while(i+1<n && prices[i+1]>prices[i]) i++;
-            int temp2=prices[i];
-            ans+=(temp2-temp);
+        for(int i=1;i<n;i++){
+            if(prices[i] > prices[i-1])
+            ans += prices[i] - prices[i-1];
         }
         return ans;
     }
