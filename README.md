@@ -1880,4 +1880,8 @@ This repository contains my **accepted LeetCode solutions** for interview prepar
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Aditii-12/leetcode/tree/main/0319-bulb-switcher/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/Aditii-12/leetcode/tree/main/0207-course-schedule/) | Medium |
 <!---LeetCode Topics End-->
